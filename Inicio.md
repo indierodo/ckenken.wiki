@@ -1,0 +1,1 @@
+CKenKen es una aplicación desarrollada en C que utiliza distintas librerías para cumplir su propósito.
